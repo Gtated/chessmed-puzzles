@@ -1,0 +1,2 @@
+Copy everything from the "puzzles" folder that build_puzzles.py made into this folder.
+You should end up with index.json, mixed.json and one .json file per category here.
