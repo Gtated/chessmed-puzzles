@@ -30,3 +30,6 @@ public/puzzles/*.json
 play-store/
 
 .DS_Store
+
+# release signing passwords (android/keystore.properties): NEVER upload
+keystore.properties
